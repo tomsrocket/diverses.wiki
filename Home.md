@@ -2,10 +2,27 @@
 
 ## Festplattenplatz aufräumen
 
+Der Ubuntu "Disk Usage Analyzer" ist super, aber zeigt standardmäßig nicht den von Docker-images und -containern belegten Speicherplatz an. Daher:  
+```bash
+# Starte Disk Usage Analyzer als root
+sudo baobab
+```
+## Von Docker belegten Speicherplatz löschen
+```bash
+# Images aufräumen
+sudo docker image list
+sudo docker image remove xyz
+
+# Container aufräumen
+sudo docker ps -a
+sudo docker rm xyz
+``` 
+
+## "Snap"s löschen
 `/var/lib/snapd/` belegt viel Speicherplatz? Sehr gute Anleitung ist hier: https://www.debugpoint.com/clean-up-snap/
 
 Man kann alles mit dem Tool `snap` machen. Liste aller Snaps anzeigen: 
-```
+```bash
 snap list --all
 ```
 
