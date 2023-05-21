@@ -16,7 +16,12 @@ sudo docker image remove xyz
 # Container aufräumen
 sudo docker ps -a
 sudo docker rm xyz
-``` 
+
+# Free up disk space in /var/lib/docker/overlay2: 
+docker system prune -a # Vorsicht ist geboten - löscht gestoppte Container
+# Free up disk space in /var/lib/docker/volumes: 
+docker volume rm $(docker volume ls -qf dangling=true) 
+```
 
 ## "Snap"s löschen
 `/var/lib/snapd/` belegt viel Speicherplatz? Sehr gute Anleitung ist hier: https://www.debugpoint.com/clean-up-snap/
