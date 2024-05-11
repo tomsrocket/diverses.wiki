@@ -24,3 +24,6 @@
   - Stoff reinlegen. Sollte komplett glatt aufliegen.  
   - Zeit einstellen. 100-120 Sekunden, dann hält das am besten. 
   - Wenn die Temperatur erreicht ist, dann den Hebel runterdrücken. Richtig feste, bis der einrastet. Warten. Wenn die Zeit um ist, piept es. Wieder hochklappen, ausschalten, TShirt entnehmen. Folie vorsichtig abziehen. Fertig!
+
+Wenn ein Fehler kommt, dann liegt's vielleicht daran, dass das Device nicht beschreibbar ist. Dann am besten das mal ausprobieren: `sudo chmod 777 /dev/ttyUSB0`
+ 
