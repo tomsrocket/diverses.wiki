@@ -54,3 +54,14 @@ sudo ./clean_snap.sh
 ## Royal Kludge RK68 Keyboard Shortcuts
 * Toggle "FN Lock" => Right Shift, FN, left Strg
 
+# Rechner neu aufsetzen
+
+supo apt install..
+ * terminator - Ersatz für das Standard-Terminal mit coolem Screen Tiling (STRG+O, STRG+E, ALT+Pfeiltasten)
+ * powerline - Powerline braucht man für die Bash auf jeden Fall
+ * neovim - Texteditor für die Kommandozeile
+ * code - VSCode Code Editor, fast eine vollwertige IDE
+ * python3, npm - Programmiersprachen
+
+Außerdem installieren 
+ * SCM Breeze - Abkürzungen gs, ga, gco um schneller mit Git auf der Kommandozeile zu arbeiten
