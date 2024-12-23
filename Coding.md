@@ -30,3 +30,12 @@ nodemon -e jinja2,py --watch PyBibStat --watch template --exec python3 bla.py --
 ```bash
 iconv -f ISO-8859-1 -t UTF-8//TRANSLIT inputfile.csv -o outputfile.csv
 ```
+
+### PDF aus JPG Bildern erstellen
+
+```bash 
+# Erst die Bilder verkleinern
+mogrify -quality 20 *.jpg
+
+# Dann eine PDF Datei draus machen
+img2pdf *.jpg --output combined.pdf
