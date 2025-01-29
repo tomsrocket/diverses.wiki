@@ -39,3 +39,9 @@ mogrify -quality 20 *.jpg
 
 # Dann eine PDF Datei draus machen
 img2pdf *.jpg --output combined.pdf
+```
+
+PDF Datei verkleinern
+```bash
+ps2pdf -dPDFSETTINGS=/ebook input.pdf output.pdf
+```
