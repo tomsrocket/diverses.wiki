@@ -45,3 +45,10 @@ PDF Datei verkleinern
 ```bash
 ps2pdf -dPDFSETTINGS=/ebook input.pdf output.pdf
 ```
+
+## Data Viz
+
+* https://vega.github.io/
+* https://marimo.io/
+* https://plotly.com/
+* https://observablehq.com/
