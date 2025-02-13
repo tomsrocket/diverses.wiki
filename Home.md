@@ -54,6 +54,21 @@ sudo ./clean_snap.sh
 ## Royal Kludge RK68 Keyboard Shortcuts
 * Toggle "FN Lock" => Right Shift, FN, left Strg
 
+## Tastatur mit englischem Layout nutzen: 
+Use the ENG-INTL keyboard. (¨USA International mit Akzenttasten¨)
+
+It gives you the standard QWERTY keyboard along with an ALT-GR key (right ALT key) and the ability to "combine" certain characters. Certain characters are as follows:
+```
+    ALT-GR = Right ALT key
+    APOSTROPHE = SHIFT + links neben Returntaste
+    ä (umlaut) = QUOTATION_MARK (SHIFT + APOSTROPHE) + A
+        The same pattern applies for ë, ï, ö, ü, and ÿ.
+        Type [ QUOTATION_MARK + SPACE ] or [ ALT-GR + QUOTATION_MARK ] to get a normal quotation mark. 
+    ß = ALT-GR + S
+    «» (quotes) = ALT-GR + [corresponding bracket]
+    € = ALT-GR + 5
+```
+
 # Rechner neu aufsetzen
 
 supo apt install..
