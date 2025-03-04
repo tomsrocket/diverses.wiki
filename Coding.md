@@ -39,6 +39,9 @@ mogrify -quality 20 *.jpg
 
 # Dann eine PDF Datei draus machen
 img2pdf *.jpg --output combined.pdf
+
+# heic Bilder konvertieren (mit super low jpg quality, ansonsten einfach -quality 20 weglassen)
+mogrify -monitor -quality 20 -format jpg *.heic
 ```
 
 PDF Datei verkleinern
