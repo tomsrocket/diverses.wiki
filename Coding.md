@@ -48,7 +48,10 @@ PDF Datei verkleinern
 ```bash
 ps2pdf -dPDFSETTINGS=/ebook input.pdf output.pdf
 ```
-
+Dateien aus Unterverzeichnissen rekursiv kopieren
+```bash
+find . -type f -iname "*.mp4" -print -exec cp -t /pfad/zum/zielverzeichnis {} +
+```
 ## Data Viz
 
 * https://vega.github.io/
